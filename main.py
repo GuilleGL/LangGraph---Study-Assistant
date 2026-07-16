@@ -72,4 +72,4 @@ def run_study_session(topic: str):
 
 
 if __name__ == "__main__":
-    run_study_session("Producción musical")
+    run_study_session("Gestión de escalas portuarias")
